@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --brand-green: #15803d;
+  --brand-green-dark: #166534;
+  --brand-green-light: #f0fdf4;
+  --text-main: #0f172a;
+  --text-soft: #475569;
+  --card-bg: #ffffff;
+  --border-soft: #d1d5db;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--brand-green-light);
+  color: var(--text-main);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}

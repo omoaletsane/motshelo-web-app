@@ -1,0 +1,10 @@
+type DistributionRow = {
+  member_id: number;
+  full_name: string;
+  txn_year: number;
+  balance_brought_forward: number;
+  november_loan_balance: number;
+  december_payment_required: number;
+  december_loan_balance: number;
+  distribution: number;
+};

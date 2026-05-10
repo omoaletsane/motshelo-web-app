@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-green: #15803d;       /* main */
+  --brand-green-dark: #166534;  /* darker */
+  --brand-green-light: #dcfce7; /* light bg */
+}
+
+/* background */
+body {
+  @apply bg-green-50 text-slate-900;
+}
+
+/* buttons */
+.btn-primary {
+  @apply bg-green-700 text-white hover:bg-green-800 transition rounded-lg px-4 py-2;
+}
+
+/* cards */
+.card {
+  @apply rounded-2xl border bg-white p-5 shadow-sm;
+}
