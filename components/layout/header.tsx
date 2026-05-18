@@ -26,9 +26,9 @@ export function Header() {
         />
 
         <div className="text-xs text-slate-600 leading-tight">
-          <p className="font-semibold text-slate-700">Kamogelo C Matlhola</p>
-          <p>Orange Money: 72367852</p>
-          <p>Pay to Cell: 74787625</p>
+          <p className="font-semibold text-slate-700">Kamgello K Maatholla</p>
+          <p>Orange Money: 7723687852</p>
+          <p>Pay to Cell: 7747897625</p>
         </div>
 
       </div>
